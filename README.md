@@ -12,7 +12,6 @@
 🔹 Languages: Python, SQL
 🔹 ML & AI: TensorFlow, Scikit-Learn
 🔹 Data Science & Data Analysis: Pandas, NumPy, Matplotlib, Seaborn, Excel, Power Bi
-🔹 Deployment: Flask
 🔹 Version Control: Git, GitHub
 
 📈 GitHub Stats
