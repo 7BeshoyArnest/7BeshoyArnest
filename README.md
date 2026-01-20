@@ -1,22 +1,23 @@
 👋 Hi, I'm Beshoy Arnest!
-🎯 Data Analysis & Data Science & AI Enthusiast | 📊 Passionate about Machine Learning & Deep Learning | 🚀 Building intelligent solutions
+🎯 AI, NLP & Data Science Enthusiast | 📊 Passionate about Machine Learning, Deep Learning & LLMs | 🚀 Building intelligent AI-powered solutions
 
 🔥 About Me
-🧠 Exploring AI, Machine Learning, and Deep Learning
-📊 Working on Data Science projects
-💡 Interested in AI-powered applications and model optimization
-🏗️ Building end-to-end ML projects
-🌍 Open to collaborations and contributions
+🧠 Exploring AI, NLP, Large Language Models, and Deep Learning
+📊 Working on Data Science and AI projects
+💡 Interested in model fine-tuning, prompt engineering, and AI system deployment
+🏗️ Building end-to-end ML & NLP projects with real-world applications
+🌍 Open to collaborations, research, and contributions
 
 🚀 Tech Stack
 🔹 Languages: Python, SQL
-🔹 ML & AI: TensorFlow, Scikit-Learn
-🔹 Data Science & Data Analysis: Pandas, NumPy, Matplotlib, Seaborn, Excel, Power Bi
-🔹 Version Control: Git, GitHub
-
-📈 GitHub Stats
+🔹 Machine Learning & Deep Learning: TensorFlow, PyTorch, Scikit-Learn
+🔹 NLP & LLMs: Hugging Face Transformers, Token Classification, Fine-tuning (LoRA, GRPO)
+🔹 Data Science & Analysis: Pandas, NumPy, Matplotlib, Seaborn, Excel, Power BI
+🔹 Version Control & Deployment: Git, GitHub, FastAPI, Streamlit
 
 🤝 Connect with Me
-🔗 GitHub: github.com/7BeshoyArnest
-📧 Email:  beshoyarnest01@gmail.com
-💼 LinkedIn: https://www.linkedin.com/in/beshoy-arnest-a3548a23a/ 
+🔗 GitHub: https://github.com/7BeshoyArnest
+
+📧 Email: beshoyarnest01@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/beshoy-arnest-a3548a23a/
