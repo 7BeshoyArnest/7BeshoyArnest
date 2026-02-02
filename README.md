@@ -13,7 +13,7 @@
 🔹 Machine Learning & Deep Learning: TensorFlow, PyTorch, Scikit-Learn
 🔹 NLP & LLMs: Hugging Face Transformers, Token Classification, Fine-tuning (LoRA, GRPO)
 🔹 Data Science & Analysis: Pandas, NumPy, Matplotlib, Seaborn, Excel, Power BI
-🔹 Version Control & Deployment: Git, GitHub, FastAPI, Streamlit
+🔹 Version Control & Deployment: Git, GitHub, Docker, FastAPI, Streamlit
 
 🤝 Connect with Me
 
