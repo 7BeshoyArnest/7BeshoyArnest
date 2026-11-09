@@ -24,7 +24,7 @@ I'm a **Junior AI Engineer** specializing in **NLP, Computer Vision, and Large L
 - ⚡ Achieved **94.5% accuracy** in Arabic Sentiment Analysis and **93%** in Named Entity Recognition
 - 🚀 Experienced in **fine-tuning transformers** with LoRA & GRPO, and deploying with **FastAPI + Docker**
 - 📊 Also skilled in **Data Science** — fraud detection, churn prediction, EDA, and BI dashboards
-- 🎓 Final-year B.Sc. student in Computers & Information @ Minia University (GPA: 3.01/4.0)
+- 🎓 Computer Science Graduate From Fcaulty of Computers and Information, Minia University (GPA: 3.1/4.0)
 - 🌍 Open to **collaborations, research, and junior AI/ML opportunities**
 
 ---
@@ -35,7 +35,7 @@ I'm a **Junior AI Engineer** specializing in **NLP, Computer Vision, and Large L
 > Detects **cataract, diabetic retinopathy, and glaucoma** from retinal fundus images using CNNs.
 
 - 🏆 Training Acc: **99.47%** | Val Acc: **87.43%** | F1: Cataract 0.92, DR 0.98, Glaucoma 0.79
-- 🛠️ Python · PyTorch · CNNs · Flask REST API · Docker · Medical Image Classification
+- 🛠️ Python · Tensorflow ·Keras · CNNs · Flask REST API · Medical Image Classification
 - 🔗 [GitHub](https://github.com/7BeshoyArnest/ClearSight)
 
 ---
