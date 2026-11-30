@@ -18,13 +18,13 @@
 
 ## 🧠 About Me
 
-I'm a **Junior AI Engineer** specializing in **NLP, Computer Vision, and Large Language Models**, with a strong background in **Data Science and ML Engineering**.
+I'm a **Junior AI Engineer** and recent graduate working on **NLP, Computer Vision, and Large Language Models**, with hands-on **Data Science and ML** projects.
 
-- 🔭 I build and deploy **end-to-end AI systems** — from model training to production-ready APIs
-- ⚡ Achieved **94.5% accuracy** in Arabic Sentiment Analysis and **93%** in Named Entity Recognition
-- 🚀 Experienced in **fine-tuning transformers** with LoRA & GRPO, and deploying with **FastAPI + Docker**
-- 📊 Also skilled in **Data Science** — fraud detection, churn prediction, EDA, and BI dashboards
-- 🎓 Computer Science Graduate From Fcaulty of Computers and Information, Minia University (GPA: 3.1/4.0)
+- 🔭 I build **end-to-end AI projects** — from model training to REST APIs and demo apps
+- ⚡ **94.5% accuracy** on a held-out test set for Arabic sentiment analysis and **~93%** token accuracy for Named Entity Recognition
+- 🚀 **Fine-tuning transformers** with LoRA & GRPO, and serving models with **FastAPI / Flask + Docker**
+- 📊 Also **Data Science** projects — fraud detection, churn prediction, EDA, and BI dashboards
+- 🎓 B.Sc. in Computers and Information, Minia University, 2021 – 2025 (GPA: 3.1/4.0)
 - 🌍 Open to **collaborations, research, and junior AI/ML opportunities**
 
 ---
@@ -32,16 +32,16 @@ I'm a **Junior AI Engineer** specializing in **NLP, Computer Vision, and Large L
 ## 🚀 Featured Projects
 
 ### 🔬 ClearSight — AI-Powered Eye Disease Detection *(Graduation Project)*
-> Detects **cataract, diabetic retinopathy, and glaucoma** from retinal fundus images using CNNs.
+> Screens retinal fundus images for **cataract, diabetic retinopathy and glaucoma** (plus a normal class) with VGG19 transfer learning. Team project: I built the model and the Flask prediction API; the .NET backend and web app were built mainly by a teammate.
 
-- 🏆 Training Acc: **99.47%** | Val Acc: **87.43%** | F1: Cataract 0.92, DR 0.98, Glaucoma 0.79
-- 🛠️ Python · Tensorflow ·Keras · CNNs · Flask REST API · Medical Image Classification
+- 📈 Validation accuracy: **87.43%** | F1: Cataract 0.92, DR 0.98, Glaucoma 0.79 (training accuracy 99.47%, so the model overfits)
+- 🛠️ Python · TensorFlow · Keras · VGG19 · Flask REST API · Medical Image Classification
 - 🔗 [GitHub](https://github.com/7BeshoyArnest/ClearSight)
 
 ---
 
-### 🤖 GRPO Fine-Tuning of SmolLM2-135M for Instruction Following
-> Fine-tuned a 135M LLM using **GRPO reinforcement learning** + **LoRA** for efficient instruction-following.
+### 🤖 GRPO Fine-Tuning of SmolLM-135M for Length-Controlled Summaries
+> Fine-tuned SmolLM-135M-Instruct with **GRPO** + **LoRA** so summaries stay close to a target length (follows the Hugging Face course GRPO tutorial, with my own FastAPI + Streamlit deployment).
 
 - 🛠️ Python · LLMs · GRPO · LoRA · Hugging Face · FastAPI · Streamlit · W&B · Docker
 - 🔗 [GitHub](https://github.com/7BeshoyArnest/FineTuning_SmolLM2-135M_UsingGRPO) · [Live Demo](https://7beshoyarnest-finetuning-smollm2-135m-u-streamlit-appapp-3zmsha.streamlit.app/)
@@ -49,9 +49,9 @@ I'm a **Junior AI Engineer** specializing in **NLP, Computer Vision, and Large L
 ---
 
 ### 🌐 Arabic Sentiment Analysis with Fine-Tuned AraBERT
-> End-to-end Arabic sentiment analysis with **emoji-aware tokenization**, fine-tuned on arsentd_lev.
+> End-to-end Arabic sentiment analysis with **emoji-aware tokenization**, fine-tuned on the Arabic Sentiment Twitter Corpus.
 
-- 📈 Accuracy: **~94.5%** | AUC: **0.986**
+- 📈 Test accuracy: **94.55%** | Macro F1: **94.55%** | AUC: **0.986**
 - 🛠️ Python · NLP · AraBERT · Transformer Fine-tuning · FastAPI · Streamlit · Docker
 - 🔗 [GitHub](https://github.com/7BeshoyArnest/arabic-bert-sentiment) · [Live Demo](https://7beshoyarnest-arabic-bert-sentiment-streamlit-appapp-juapkj.streamlit.app/)
 
@@ -60,24 +60,40 @@ I'm a **Junior AI Engineer** specializing in **NLP, Computer Vision, and Large L
 ### 🏷️ Transformer-Based Named Entity Recognition (NER)
 > Token-level entity recognition (persons, locations, organizations) using fine-tuned **BERT** on WikiANN.
 
-- 📈 Accuracy: **~93%** | F1-Score: **~84.2%**
+- 📈 Accuracy: **~93%** | F1-Score: **~84.3%**
 - 🛠️ Python · BERT · Token Classification · PyTorch · Hugging Face · seqeval · FastAPI · Docker
 - 🔗 [GitHub](https://github.com/7BeshoyArnest/Named_Entity_Recognition) · [Live Demo](https://7beshoyarnest-named-entity-recognition-streamlit-appapp-slyhux.streamlit.app/)
 
 ---
 
 ### 💳 Credit Card Fraud Detection
-> Fraud detection on highly imbalanced data (<0.2% fraud) using SMOTE + ensemble models.
+> Fraud detection on highly imbalanced data (473 fraud cases in 275,663 transactions, ~0.17%). Compared undersampling, SMOTE (training split only) and no resampling with Logistic Regression, Decision Tree and Random Forest. Best: Random Forest with SMOTE, F1 0.80 on a held-out test set. Flask API with Swagger.
 
-- 🛠️ Python · Scikit-learn · XGBoost · SMOTE · Pandas · Matplotlib · Seaborn
+- 🛠️ Python · Scikit-learn · imbalanced-learn (SMOTE) · Pandas · Flask · Joblib
 - 🔗 [GitHub](https://github.com/7BeshoyArnest/Credit_Card_Fraud_Detection_Using_ML)
 
 ---
 
-### 📊 Marketing Campaign Analysis
-> Full pipeline: SQL extraction → Python NLP sentiment → Power BI dashboard delivery.
+### 🏦 Bank Customer Churn Prediction
+> Predicts which bank customers are likely to leave. Compared six models; Random Forest was best at 81.9% accuracy, 55% precision and 63% recall on a held-out test set (SMOTE on the training split only). Flask API with Swagger.
 
-- 🛠️ SQL · Python · NLTK · Power BI · Customer Segmentation · Business Intelligence
+- 🛠️ Python · Scikit-learn · imbalanced-learn (SMOTE) · Pandas · Flask
+- 🔗 [GitHub](https://github.com/7BeshoyArnest/Bank_Customer_Churn_Prediction_Project_Using_ML)
+
+---
+
+### 🩺 Medical Chatbot (RAG)
+> Answers medical questions from the Gale Encyclopedia of Medicine (Vol. 1) with retrieval-augmented generation: MiniLM embeddings, a Pinecone index and a Groq LLM, behind a Flask chat UI.
+
+- 🛠️ Python · LangChain · Pinecone · Groq · Flask · Streamlit · Docker
+- 🔗 [GitHub](https://github.com/7BeshoyArnest/Medical-Chatbot-with-LLMs-LangChain-Pinecone-Flask--Streamlit)
+
+---
+
+### 📊 Marketing Campaign Analysis
+> Full pipeline: SQL Server cleaning → Python (NLTK VADER) review sentiment → four-page Power BI dashboard (conversion, social media, customer reviews).
+
+- 🛠️ SQL (CTEs, window functions) · Python · NLTK · Power BI · DAX
 - 🔗 [GitHub](https://github.com/7BeshoyArnest/Marketing_Analysis-python-SQL-Power_BI)
 
 ---
@@ -96,9 +112,11 @@ I'm a **Junior AI Engineer** specializing in **NLP, Computer Vision, and Large L
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-009688?style=flat)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat)
 
 ### Backend & MLOps
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
